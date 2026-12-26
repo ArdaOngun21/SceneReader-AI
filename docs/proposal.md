@@ -284,6 +284,12 @@ The benchmark intentionally balances four groups and cannot estimate the frequen
 
 A single hosted model limits generalisation across providers. Prior exposure to public benchmark images during pre-training cannot be ruled out. Separate results for the additional photographs will help identify discrepancies between benchmark performance and performance on newly captured images. The final report will record the model identifier and evaluation date.
 
+## AI Disclosure
+
+The authors used OpenAI’s ChatGPT to help structure and draft this proposal, refine its academic language, identify relevant literature and format citations.
+
+During the project, the authors will use generative AI as needed to explore technical approaches, assist with coding and debugging, develop tests and revise documentation. They will document substantive uses, verify references against the original sources and test AI-assisted code. The authors remain responsible for the methodology, analysis, interpretation and final submission.
+
 ## 26. References
 
 [1] [A. Singh et al., “Towards VQA Models That Can Read,” in Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR), 2019. arXiv:1904.08920.](https://arxiv.org/abs/1904.08920)
@@ -316,8 +322,4 @@ A single hosted model limits generalisation across providers. Prior exposure to 
 
 [15] [VQA, “Evaluation Code,” Visual Question Answering. Accessed Dec. 26, 2026.](https://visualqa.org/evaluation.html)
 
-## AI Disclosure
 
-The authors used OpenAI’s ChatGPT to help structure and draft this proposal, refine its academic language, identify relevant literature and format citations.
-
-During the project, the authors will use generative AI as needed to explore technical approaches, assist with coding and debugging, develop tests and revise documentation. They will document substantive uses, verify references against the original sources and test AI-assisted code. The authors remain responsible for the methodology, analysis, interpretation and final submission.

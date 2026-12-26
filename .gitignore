@@ -1,6 +1,37 @@
+# Local configuration and credentials
 .env
 .env.*
-!.env.example
+*.env
+*.env.*
+.envrc
+!/.env.example
+.streamlit/secrets.toml
+secrets/
+secrets.json
+secrets.toml
+secrets.yaml
+secrets.yml
+credentials.json
+credentials*.json
+service-account*.json
+service_account*.json
+*firebase-adminsdk*.json
+client_secret*.json
+config.local.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.token
+id_rsa
+id_ed25519
+.ssh/
+.aws/
+.netrc
+.npmrc
+
+# Dependencies and generated files
 .venv/
 venv/
 __pycache__/
@@ -12,7 +43,12 @@ node_modules/
 dist/
 build/
 *.log
+
+# Local state and private input data
 *.db
+*.db-wal
+*.db-shm
+*.db-journal
 *.sqlite*
 data/*
 !data/README.md
@@ -21,6 +57,20 @@ uploads/
 sessions/
 exports/
 .cache/
+
+# Models, notebook checkpoints and raw experiment output
+*.pt
+*.pth
+*.onnx
+*.safetensors
+.ipynb_checkpoints/
+experiments/**/raw/
+evaluation/results/raw/
+evaluation/results/predictions*.csv
+evaluation/results/predictions*.json
+evaluation/results/predictions*.jsonl
+
+# Editor and OS files
 .vscode/
 .idea/
 .DS_Store

@@ -315,3 +315,9 @@ A single hosted model limits generalisation across providers. Prior exposure to 
 [14] [Y. Li, Y. Du, K. Zhou, J. Wang, W. X. Zhao, and J.-R. Wen, “Evaluating Object Hallucination in Large Vision-Language Models,” in Proc. EMNLP, 2023, pp. 292–305. doi: 10.18653/v1/2023.emnlp-main.20.](https://aclanthology.org/2023.emnlp-main.20/)
 
 [15] [VQA, “Evaluation Code,” Visual Question Answering. Accessed Dec. 26, 2026.](https://visualqa.org/evaluation.html)
+
+## AI Disclosure
+
+The authors used OpenAI’s ChatGPT to help structure and draft this proposal, refine its academic language, identify relevant literature and format citations.
+
+During the project, the authors will use generative AI as needed to explore technical approaches, assist with coding and debugging, develop tests and revise documentation. They will document substantive uses, verify references against the original sources and test AI-assisted code. The authors remain responsible for the methodology, analysis, interpretation and final submission.
